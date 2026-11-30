@@ -80,7 +80,7 @@ It also entered the live inputs into the FX Hedging Lab. The forward, money-mark
 - Tidied the stale workbook labels flagged in the 2026-11-22 review (Cover subtitle, two Checks labels), labels only.
 - Corrected the money-market figure in my brief ($2,649,237 → $2,694,656).
 - Added a project section to the top-level README linking each stage's artifact, and updated the data/ stub README.
-- Set the one-line repository description.
+- Tried to set the one-line repository description, but settings changes are blocked from Claude's session; I set it myself on GitHub.
 - Drafted the prompt for the independent LLM run, and listed the workbook figures to compare against.
 
 **What was wrong and how it was caught:** The brief's money-market sentence had carried the put-floor figure since my Stage 3 fix. The workbook's $2,694,656 at placeholder rates showed the mismatch.
