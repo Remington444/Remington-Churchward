@@ -71,3 +71,16 @@ The problem statement is missing two required items. It has no settlement date (
 It also entered the live inputs into the FX Hedging Lab. The forward, money-market and parity figures agree. The put differs by $374.61, because the Lab subtracts the premium as paid ($35,280) and the workbook carries it forward at R_USD ($35,654.61), as spec §4 says.
 
 **What was wrong and how it was caught:** The provenance and parity notes kept the placeholder wording and the old $102,064 gap after the live data loaded. Claude caught this by reading the Cover and Notes after recalculation, not from any check, because V1–V19 test numbers, not labels. I still need to verify each value at its source and write the memo.
+
+## 2026-11-29 (Stage 5 setup and repo polish)
+
+**What I asked:** Execute Stage 5. Claude handled the mechanical parts and set up the rest. The independent LLM run, the hand verification, the validation analysis and the decision memo stay mine.
+
+**What was produced:**
+- Tidied the stale workbook labels flagged in the 2026-11-22 review (Cover subtitle, two Checks labels), labels only.
+- Corrected the money-market figure in my brief ($2,649,237 → $2,694,656).
+- Added a project section to the top-level README linking each stage's artifact, and updated the data/ stub README.
+- Tried to set the one-line repository description, but settings changes are blocked from Claude's session; I set it myself on GitHub.
+- Drafted the prompt for the independent LLM run, and listed the workbook figures to compare against.
+
+**What was wrong and how it was caught:** The brief's money-market sentence had carried the put-floor figure since my Stage 3 fix. The workbook's $2,694,656 at placeholder rates showed the mismatch.
